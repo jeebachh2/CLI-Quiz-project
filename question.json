@@ -1,0 +1,57 @@
+[
+    {
+        "question": "which language run in web browser?",
+        "options": ["java", "c", "python", "javascript"],
+        "answer": 4
+    },
+     {
+        "question": "Which technology is primarily responsible for the styling of web pages?",
+        "options": ["javaScript", "HTML", "CSS", "Python"],
+        "answer": 3
+    },
+     {
+        "question": "What does CSS stand for?",
+        "options": [
+            "jCreative Style Sheets", 
+            "Cascading Style Sheets", 
+            "Computer Style Sheets", 
+            "Custom Style Sheets"],
+        "answer": 2
+    },
+     {
+        "question": "Which programming language is mainly used for adding interactivity to websites?",
+        "options": ["HTML", "CSS", "python", "javascript"],
+        "answer": 4
+    },
+     {
+        "question": " Which of the following is not a back-end programming language commonly used in web development?",
+        "options": ["PHP", "Ruby", "JAva", "HTML"],
+        "answer": 4
+    },
+     {
+        "question": "Which HTML tag is used to create a hyperlink?",
+        "options": ["{a}", "{link}", "{h1}", "{p}"],
+        "answer": 1
+    },
+     {
+        "question": "Which of the following is a popular front-end development framework maintained by Google?",
+        "options": ["React", "Angular", "Vue.js", "Django"],
+        "answer": 2
+    },
+     {
+        "question": "Which HTTP method is typically used to retrieve data from a web server?",
+        "options": ["GET", "POST", "PUT", "DELETE"],
+        "answer": 1
+    },
+    {
+        "question": " Which HTML tag is used to define a table in web development?",
+        "options": ["{table}", "{div}", "{form}", "{img}"],
+        "answer": 1
+    },
+    {
+        "question": "Which of the following is used to store and query data in a tabular format in web development?",
+        "options": ["Database", "API", "JSON", "XML"],
+        "answer": 1
+    }
+
+]
